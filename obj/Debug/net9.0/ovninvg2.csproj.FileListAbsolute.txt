@@ -1,0 +1,15 @@
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/bin/Debug/net9.0/ovninvg2
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/bin/Debug/net9.0/ovninvg2.deps.json
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/bin/Debug/net9.0/ovninvg2.runtimeconfig.json
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/bin/Debug/net9.0/ovninvg2.dll
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/bin/Debug/net9.0/ovninvg2.pdb
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.GeneratedMSBuildEditorConfig.editorconfig
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.AssemblyInfoInputs.cache
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.AssemblyInfo.cs
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.csproj.CoreCompileInputs.cache
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.sourcelink.json
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.dll
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/refint/ovninvg2.dll
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.pdb
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ovninvg2.genruntimeconfig.cache
+/home/teknikprogrammet/Dokument/GitHub/ovninvg2/obj/Debug/net9.0/ref/ovninvg2.dll
